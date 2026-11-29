@@ -289,7 +289,7 @@
         <div class="flex flex-wrap items-center gap-3 no-print w-full md:w-auto justify-start md:justify-end">
             <div class="text-left md:text-right bg-slate-50 px-4 py-2 rounded-xl border border-slate-200/80">
                 <p class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Gerado em</p>
-                <p class="text-sm font-bold text-slate-700">28/11/2026 22:05:57</p>
+                <p class="text-sm font-bold text-slate-700">28/11/2026 22:11:40</p>
             </div>
             
             <button onclick="exportTableToCSV()" class="inline-flex items-center gap-2 px-3.5 py-2 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-xs rounded-xl border border-slate-200 shadow-sm transition-all hover:shadow" title="Exportar dados para planilha Excel / CSV">
@@ -313,7 +313,7 @@
             <div>
                 <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Total de Testes</p>
                 <p class="text-3xl font-extrabold text-slate-900 mt-1">4</p>
-                <p class="text-xs text-slate-400 mt-1">Duração: <span class="font-medium text-slate-600" title="Tempo total: 85.3s">1min 25s</span></p>
+                <p class="text-xs text-slate-400 mt-1">Duração: <span class="font-medium text-slate-600" title="Tempo total: 48.9s">48.9s</span></p>
             </div>
             <div class="p-3.5 rounded-xl bg-blue-50 text-blue-600 border border-blue-100">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
@@ -324,9 +324,9 @@
         <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80 flex items-center justify-between hover:shadow-md transition-shadow border-l-4 border-l-emerald-500 kpi-card">
             <div>
                 <p class="text-xs font-semibold text-emerald-700 uppercase tracking-wider">Aprovados</p>
-                <p class="text-3xl font-extrabold text-emerald-600 mt-1">3</p>
+                <p class="text-3xl font-extrabold text-emerald-600 mt-1">4</p>
                 <p class="text-xs text-emerald-600/80 mt-1 font-medium">
-                    75.0% do total
+                    100.0% do total
                 </p>
             </div>
             <div class="p-3.5 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-100">
@@ -338,9 +338,9 @@
         <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80 flex items-center justify-between hover:shadow-md transition-shadow border-l-4 border-l-rose-500 kpi-card">
             <div>
                 <p class="text-xs font-semibold text-rose-700 uppercase tracking-wider">Falhas</p>
-                <p class="text-3xl font-extrabold text-rose-600 mt-1">1</p>
+                <p class="text-3xl font-extrabold text-rose-600 mt-1">0</p>
                 <p class="text-xs text-rose-600/80 mt-1 font-medium">
-                    25.0% do total
+                    0.0% do total
                 </p>
             </div>
             <div class="p-3.5 rounded-xl bg-rose-50 text-rose-600 border border-rose-100">
@@ -367,15 +367,15 @@
             <div>
                 <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Taxa de Sucesso</p>
                 <div class="flex items-baseline gap-2 mt-1">
-                    <span class="text-3xl font-extrabold text-amber-600">
-                        75.0%
+                    <span class="text-3xl font-extrabold text-emerald-600">
+                        100.0%
                     </span>
-                    <span class="text-xs text-slate-400 font-medium">Média: 21.3s</span>
+                    <span class="text-xs text-slate-400 font-medium">Média: 12.2s</span>
                 </div>
             </div>
             <!-- Mini Progress Bar -->
             <div class="w-full bg-slate-100 rounded-full h-2 mt-3 overflow-hidden">
-                <div class="bg-amber-500 h-2 rounded-full transition-all duration-500" style="width: 75.0%"></div>
+                <div class="bg-emerald-500 h-2 rounded-full transition-all duration-500" style="width: 100.0%"></div>
             </div>
         </div>
 
@@ -396,11 +396,11 @@
             <div class="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-slate-100 text-center">
                 <div class="p-2 rounded-lg bg-emerald-50">
                     <p class="text-[11px] font-semibold text-emerald-800">Passou</p>
-                    <p class="text-base font-bold text-emerald-600">3</p>
+                    <p class="text-base font-bold text-emerald-600">4</p>
                 </div>
                 <div class="p-2 rounded-lg bg-rose-50">
                     <p class="text-[11px] font-semibold text-rose-800">Falhou</p>
-                    <p class="text-base font-bold text-rose-600">1</p>
+                    <p class="text-base font-bold text-rose-600">0</p>
                 </div>
                 <div class="p-2 rounded-lg bg-amber-50">
                     <p class="text-[11px] font-semibold text-amber-800">Pulado</p>
@@ -463,11 +463,11 @@
                         </button>
                         <button onclick="filterStatus('PASSED')" id="btn-filter-PASSED" 
                             class="filter-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-emerald-700 transition-all">
-                            ✅ Passou (3)
+                            ✅ Passou (4)
                         </button>
                         <button onclick="filterStatus('FAILED')" id="btn-filter-FAILED" 
                             class="filter-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-rose-700 transition-all">
-                            ❌ Falhou (1)
+                            ❌ Falhou (0)
                         </button>
                         <button onclick="filterStatus('SKIPPED')" id="btn-filter-SKIPPED" 
                             class="filter-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-amber-700 transition-all">
@@ -515,15 +515,15 @@
                 <tbody class="block md:table-row-group bg-white divide-y divide-slate-100 font-normal text-sm" id="test-tbody">
                     
                     <tr class="block md:table-row p-4 md:p-0 test-row hover:bg-slate-50/80 transition-colors group" 
-                        data-status="FAILED" 
+                        data-status="PASSED" 
                         data-modulo="finanças"
                         data-tela="crédito de clientes"
                         data-name="inclusão de crédito e aumento do saldo [finanças | crédito de clientes] inclusão de crédito e aumento do saldo"
                         data-metodo="test_inclusao_credito_cliente"
-                        data-triage="unknown"
-                        data-id="2605">
+                        data-triage=""
+                        data-id="2609">
                         
-                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2605">
+                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2609">
                             #01
                         </td>
                         
@@ -551,45 +551,39 @@
                                 </div>
 
                                 
-                                <span class="text-xs text-rose-600 line-clamp-1 mt-0.5 font-mono bg-rose-50/70 px-2 py-0.5 rounded border border-rose-100">
-                                    tests\e2e\sgo\financas\credito_de_clientes\test_credito_cliente.py:89: in test_inclusao_credito_cliente
-                                </span>
-                                
                             </div>
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center align-middle">
                             
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200/80">
-                                <span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse"></span>
-                                Falhou
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200/80">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                Passou
                             </span>
                             
                         </td>
 
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center align-middle">
                             
-                            <span class="px-2.5 py-0.5 text-xs font-semibold rounded-md bg-slate-100 text-slate-600">
-                                Unknown
-                            </span>
+                            <span class="text-xs text-slate-400 font-medium">—</span>
                             
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs font-mono font-medium text-slate-600 align-middle">
-                            26.67s
+                            6.28s
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs text-slate-500 font-medium align-middle">
-                            28/11/2026 22:04:50
+                            28/11/2026 22:10:48
                         </td>
 
                         <td class="block md:table-cell px-0 pt-2 pb-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-right text-xs col-acao">
                             
-                            <button id="btn-toggle-2605" onclick="toggleDetails(2605)" 
-                                data-orig-html="Falha e evidências"
-                                data-orig-class="font-semibold text-rose-600 hover:text-rose-800 bg-rose-50 hover:bg-rose-100 border border-rose-200 px-3 py-1.5 rounded-lg transition-colors"
-                                class="font-semibold text-rose-600 hover:text-rose-800 bg-rose-50 hover:bg-rose-100 border border-rose-200 px-3 py-1.5 rounded-lg transition-colors">
-                                Falha e evidências
+                            <button id="btn-toggle-2609" onclick="toggleDetails(2609)" 
+                                data-orig-html="Evidências"
+                                data-orig-class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors"
+                                class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors">
+                                Evidências
                             </button>
                             
                         </td>
@@ -597,7 +591,7 @@
 
                     <!-- Expandable Details Row for Breadcrumbs Timeline & Errors -->
                     
-                    <tr id="details-2605" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
+                    <tr id="details-2609" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
                         <td colspan="7" class="block md:table-cell p-0 border-y border-slate-800 md:max-w-0 w-full">
                             <div class="p-6 space-y-5 bg-slate-900 text-slate-100 w-full overflow-hidden">
                                 
@@ -607,9 +601,9 @@
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md shrink-0">
                                             Evidências do cenário
                                         </span>
-                                        <span class="text-xs text-slate-400 font-medium truncate">#2605 — Inclusão de crédito e aumento do saldo</span>
+                                        <span class="text-xs text-slate-400 font-medium truncate">#2609 — Inclusão de crédito e aumento do saldo</span>
                                     </div>
-                                    <button onclick="toggleDetails(2605)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
+                                    <button onclick="toggleDetails(2609)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar</span>
                                     </button>
@@ -642,100 +636,274 @@
                                     <li class="break-words"><span class="font-semibold text-slate-200">Saldo Inicial de Débito:</span> <span class="text-emerald-300">0.00</span></li>
                                     
                                     
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8952</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Inclusão · Valor Validado:</span> <span class="text-emerald-300">150.00</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Inclusão · Histórico Validado:</span> <span class="text-emerald-300">QA CREDITO CLIENTE 16356 INCLUSAO</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Inclusão · Tipo, Movimento e Origem:</span> <span class="text-emerald-300">C / C / D</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Inclusão · Saldo de Crédito:</span> <span class="text-emerald-300">0.00 → 150.00</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Inclusão · Saldo de Débito:</span> <span class="text-emerald-300">0.00 → 0.00</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Limpeza · Saldo de Crédito:</span> <span class="text-emerald-300">150.00 → 0.00</span></li>
+                                    
+                                    
+                                    
+                                    
+                                    
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Limpeza · Saldo de Débito:</span> <span class="text-emerald-300">0.00 → 0.00</span></li>
+                                    
+                                    
                                 </ul>
                                 <details>
                                     <summary class="cursor-pointer text-sm font-semibold text-slate-300 mb-3">
-                                        Passos técnicos (12)
+                                        Passos técnicos (30)
                                     </summary>
                                     <div class="flex items-center gap-2 mb-3">
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md">
-                                            Linha do Tempo E2E (12 passos)
+                                            Linha do Tempo E2E (30 passos)
                                         </span>
                                         <span class="text-xs text-slate-400 font-mono">[Finanças | Crédito de Clientes] Inclusão de crédito e aumento do saldo</span>
                                     </div>
                                     <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2 max-h-72 overflow-y-auto w-full">
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:10</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:29</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Iniciando cenário: test_inclusao_credito_cliente</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:19</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:38</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Verificando tela de NFE...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:20</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:40</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Sair'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:21</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:40</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Abrindo tela Crédito de Clientes (Finanças)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:21</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:41</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Manutenção na tela de filtro...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:42</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Tela Créditos de Clientes aberta com sucesso.</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:42</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Incluir (Alt + I)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:50</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:43</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:44</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Configurando Tipo e Tipo do Lançamento para 'Crédito'...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:45</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Cliente: 16356...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:45</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:7] = '16356'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:46</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Histórico: QA CREDITO CLIENTE 16356 INCLUSAO...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:46</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 INCLUSAO'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:47</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Valor: 150,00...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:47</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '150,00'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Gravando registro (SGO Alt+O) -> CREDCLI</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8952</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Cliente de QA: 16356 · RAZAO CREDITO CLIENTE)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:50</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Lançamentos Recuperados: 0)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:50</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo Inicial de Crédito: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:50</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo Inicial de Débito: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:50</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
                                             
-                                            <span class="text-rose-400 font-semibold break-words min-w-0">❌ Falha detectada [Unknown]: tests\e2e\sgo\financas\credito_de_clientes\test_credito_cliente.py:89: in test_inclusao_credito_cliente</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8952)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Inclusão · Valor Validado: 150.00)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Inclusão · Histórico Validado: QA CREDITO CLIENTE 16356 INCLUSAO)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Inclusão · Tipo, Movimento e Origem: C / C / D)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Inclusão · Saldo de Crédito: 0.00 → 150.00)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Inclusão · Saldo de Débito: 0.00 → 0.00)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Limpeza · Saldo de Crédito: 150.00 → 0.00)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Limpeza · Saldo de Débito: 0.00 → 0.00)</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:48</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Cenário concluído e validado com sucesso!</span>
                                             
                                         </div>
                                         
@@ -744,32 +912,10 @@
                                 
 
                                 
-                                <div>
-                                    <div class="flex items-center justify-between mb-3">
-                                        <div class="flex items-center gap-2">
-                                            <span class="px-2.5 py-0.5 text-xs font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30 rounded-md">
-                                                Stacktrace da Falha (#2605)
-                                            </span>
-                                        </div>
-                                        <button onclick="copyErrorText('error-content-2605')" class="text-xs bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1 rounded-lg border border-slate-700 transition-colors flex items-center gap-1.5">
-                                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-                                            Copiar Stacktrace
-                                        </button>
-                                    </div>
-                                    <pre id="error-content-2605" class="text-xs bg-slate-950 p-4 rounded-xl overflow-x-auto whitespace-pre-wrap break-words leading-relaxed border border-slate-800/80 font-mono text-rose-300 max-h-96 overflow-y-auto w-full">tests\e2e\sgo\financas\credito_de_clientes\test_credito_cliente.py:89: in test_inclusao_credito_cliente
-    codigo = incluir_credito(page, dados, record_property)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-tests\e2e\sgo\financas\credito_de_clientes\test_credito_cliente.py:38: in incluir_credito
-    codigo = page.incluir_credito(
-src\pages\sgo\financas\credito_cliente_page.py:275: in incluir_credito
-    raise RuntimeError("Não foi possível ativar o modo de inclusão em 'Créditos de Clientes'.")
-E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de Clientes'.</pre>
-                                </div>
-                                
 
                                 <!-- Bottom Close Button -->
                                 <div class="flex justify-end pt-2 border-t border-slate-800/80">
-                                    <button onclick="toggleDetails(2605)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
+                                    <button onclick="toggleDetails(2609)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar Detalhes</span>
                                     </button>
@@ -787,9 +933,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                         data-name="alteração do crédito e ajuste do saldo pela diferença [finanças | crédito de clientes] alteração do crédito e ajuste do saldo pela diferença"
                         data-metodo="test_alteracao_credito_cliente"
                         data-triage=""
-                        data-id="2606">
+                        data-id="2610">
                         
-                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2606">
+                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2610">
                             #02
                         </td>
                         
@@ -836,16 +982,16 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs font-mono font-medium text-slate-600 align-middle">
-                            30.03s
+                            13.89s
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs text-slate-500 font-medium align-middle">
-                            28/11/2026 22:05:23
+                            28/11/2026 22:11:06
                         </td>
 
                         <td class="block md:table-cell px-0 pt-2 pb-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-right text-xs col-acao">
                             
-                            <button id="btn-toggle-2606" onclick="toggleDetails(2606)" 
+                            <button id="btn-toggle-2610" onclick="toggleDetails(2610)" 
                                 data-orig-html="Evidências"
                                 data-orig-class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors"
                                 class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors">
@@ -857,7 +1003,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
 
                     <!-- Expandable Details Row for Breadcrumbs Timeline & Errors -->
                     
-                    <tr id="details-2606" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
+                    <tr id="details-2610" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
                         <td colspan="7" class="block md:table-cell p-0 border-y border-slate-800 md:max-w-0 w-full">
                             <div class="p-6 space-y-5 bg-slate-900 text-slate-100 w-full overflow-hidden">
                                 
@@ -867,9 +1013,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md shrink-0">
                                             Evidências do cenário
                                         </span>
-                                        <span class="text-xs text-slate-400 font-medium truncate">#2606 — Alteração do crédito e ajuste do saldo pela diferença</span>
+                                        <span class="text-xs text-slate-400 font-medium truncate">#2610 — Alteração do crédito e ajuste do saldo pela diferença</span>
                                     </div>
-                                    <button onclick="toggleDetails(2606)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
+                                    <button onclick="toggleDetails(2610)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar</span>
                                     </button>
@@ -905,7 +1051,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                     
                                     
                                     
-                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8946</span></li>
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8954</span></li>
                                     
                                     
                                     
@@ -983,291 +1129,298 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                 </ul>
                                 <details>
                                     <summary class="cursor-pointer text-sm font-semibold text-slate-300 mb-3">
-                                        Passos técnicos (40)
+                                        Passos técnicos (41)
                                     </summary>
                                     <div class="flex items-center gap-2 mb-3">
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md">
-                                            Linha do Tempo E2E (40 passos)
+                                            Linha do Tempo E2E (41 passos)
                                         </span>
                                         <span class="text-xs text-slate-400 font-mono">[Finanças | Crédito de Clientes] Alteração do crédito e ajuste do saldo pela diferença</span>
                                     </div>
                                     <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2 max-h-72 overflow-y-auto w-full">
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:51</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:50</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Iniciando cenário: test_alteracao_credito_cliente</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:51</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:50</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Abrindo tela Crédito de Clientes (Finanças)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:52</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:51</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Manutenção na tela de filtro...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:53</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:52</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Tela Créditos de Clientes aberta com sucesso.</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:04:54</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:52</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Incluir (Alt + I)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:11</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Configurando Tipo e Tipo do Lançamento para 'Crédito'...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:12</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Cliente: 16356...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:12</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:7] = '16356'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:13</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Histórico: QA CREDITO CLIENTE 16356 INCLUSAO...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:13</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 INCLUSAO'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:14</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Valor: 150,00...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:14</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '150,00'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:15</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Gravando registro (SGO Alt+O) -> CREDCLI</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:15</span>
-                                            
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8946</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:16</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Carregando crédito #8946 em Créditos de Clientes...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:19</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Acionando Alterar (Alt + A)...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:20</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Atualizando Histórico para: QA CREDITO CLIENTE 16356 ALTERACAO...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:20</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 ALTERACAO'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:21</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Atualizando Valor para: 250,00...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:21</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '250,00'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:21</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Salvando alteração do crédito (Alt + O)...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:53</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:54</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Configurando Tipo e Tipo do Lançamento para 'Crédito'...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:55</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Cliente: 16356...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:55</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:7] = '16356'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:56</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Histórico: QA CREDITO CLIENTE 16356 INCLUSAO...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:56</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 INCLUSAO'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:57</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Valor: 150,00...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:57</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '150,00'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:58</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Gravando registro (SGO Alt+O) -> CREDCLI</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:58</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8954</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:10:58</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Carregando crédito #8954 em Créditos de Clientes...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:01</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Acionando Alterar (Alt + A)...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:02</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Atualizando Histórico para: QA CREDITO CLIENTE 16356 ALTERACAO...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:02</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 ALTERACAO'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:03</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Atualizando Valor para: 250,00...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:03</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '250,00'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:04</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Salvando alteração do crédito (Alt + O)...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:05</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Cliente de QA: 16356 · RAZAO CREDITO CLIENTE)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Lançamentos Recuperados: 0)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo Inicial de Crédito: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo Inicial de Débito: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8946)</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8954)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Valor Validado: 150.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Histórico Validado: QA CREDITO CLIENTE 16356 INCLUSAO)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Tipo, Movimento e Origem: C / C / D)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Saldo de Crédito: 0.00 → 150.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Saldo de Débito: 0.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Alteração · Valor Validado: 250.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Alteração · Histórico Validado: QA CREDITO CLIENTE 16356 ALTERACAO)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Alteração · Tipo, Movimento e Origem: C / C / D)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Alteração · Saldo de Crédito: 150.00 → 250.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Alteração · Saldo de Débito: 0.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Limpeza · Saldo de Crédito: 250.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Limpeza · Saldo de Débito: 0.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:23</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:06</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Cenário concluído e validado com sucesso!</span>
                                             
@@ -1281,7 +1434,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
 
                                 <!-- Bottom Close Button -->
                                 <div class="flex justify-end pt-2 border-t border-slate-800/80">
-                                    <button onclick="toggleDetails(2606)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
+                                    <button onclick="toggleDetails(2610)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar Detalhes</span>
                                     </button>
@@ -1299,9 +1452,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                         data-name="exclusão do crédito e restauração do saldo [finanças | crédito de clientes] exclusão do crédito e restauração do saldo"
                         data-metodo="test_exclusao_credito_cliente"
                         data-triage=""
-                        data-id="2607">
+                        data-id="2611">
                         
-                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2607">
+                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2611">
                             #03
                         </td>
                         
@@ -1348,16 +1501,16 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs font-mono font-medium text-slate-600 align-middle">
-                            11.54s
+                            11.66s
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs text-slate-500 font-medium align-middle">
-                            28/11/2026 22:05:39
+                            28/11/2026 22:11:21
                         </td>
 
                         <td class="block md:table-cell px-0 pt-2 pb-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-right text-xs col-acao">
                             
-                            <button id="btn-toggle-2607" onclick="toggleDetails(2607)" 
+                            <button id="btn-toggle-2611" onclick="toggleDetails(2611)" 
                                 data-orig-html="Evidências"
                                 data-orig-class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors"
                                 class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors">
@@ -1369,7 +1522,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
 
                     <!-- Expandable Details Row for Breadcrumbs Timeline & Errors -->
                     
-                    <tr id="details-2607" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
+                    <tr id="details-2611" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
                         <td colspan="7" class="block md:table-cell p-0 border-y border-slate-800 md:max-w-0 w-full">
                             <div class="p-6 space-y-5 bg-slate-900 text-slate-100 w-full overflow-hidden">
                                 
@@ -1379,9 +1532,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md shrink-0">
                                             Evidências do cenário
                                         </span>
-                                        <span class="text-xs text-slate-400 font-medium truncate">#2607 — Exclusão do crédito e restauração do saldo</span>
+                                        <span class="text-xs text-slate-400 font-medium truncate">#2611 — Exclusão do crédito e restauração do saldo</span>
                                     </div>
-                                    <button onclick="toggleDetails(2607)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
+                                    <button onclick="toggleDetails(2611)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar</span>
                                     </button>
@@ -1417,7 +1570,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                     
                                     
                                     
-                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8948</span></li>
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8956</span></li>
                                     
                                     
                                     
@@ -1453,7 +1606,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                     
                                     
                                     
-                                    <li class="break-words"><span class="font-semibold text-slate-200">Crédito Removido:</span> <span class="text-emerald-300">8948</span></li>
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Crédito Removido:</span> <span class="text-emerald-300">8956</span></li>
                                     
                                     
                                     
@@ -1471,228 +1624,235 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                 </ul>
                                 <details>
                                     <summary class="cursor-pointer text-sm font-semibold text-slate-300 mb-3">
-                                        Passos técnicos (31)
+                                        Passos técnicos (32)
                                     </summary>
                                     <div class="flex items-center gap-2 mb-3">
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md">
-                                            Linha do Tempo E2E (31 passos)
+                                            Linha do Tempo E2E (32 passos)
                                         </span>
                                         <span class="text-xs text-slate-400 font-mono">[Finanças | Crédito de Clientes] Exclusão do crédito e restauração do saldo</span>
                                     </div>
                                     <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2 max-h-72 overflow-y-auto w-full">
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:25</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:07</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Iniciando cenário: test_exclusao_credito_cliente</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:25</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:08</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Abrindo tela Crédito de Clientes (Finanças)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:26</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:08</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Manutenção na tela de filtro...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:27</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:10</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Tela Créditos de Clientes aberta com sucesso.</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:27</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:10</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Incluir (Alt + I)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:29</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Configurando Tipo e Tipo do Lançamento para 'Crédito'...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:30</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Cliente: 16356...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:30</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:7] = '16356'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:31</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Histórico: QA CREDITO CLIENTE 16356 INCLUSAO...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:31</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 INCLUSAO'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:32</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Valor: 150,00...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:32</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '150,00'</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:33</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Gravando registro (SGO Alt+O) -> CREDCLI</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:33</span>
-                                            
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8948</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:33</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Carregando crédito #8948 em Créditos de Clientes...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:36</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Acionando Excluir (Alt + E)...</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:38</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:10</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:11</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Configurando Tipo e Tipo do Lançamento para 'Crédito'...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:13</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Cliente: 16356...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:13</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:7] = '16356'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:14</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Histórico: QA CREDITO CLIENTE 16356 INCLUSAO...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:14</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA CREDITO CLIENTE 16356 INCLUSAO'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:15</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Valor: 150,00...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:15</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '150,00'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:15</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Gravando registro (SGO Alt+O) -> CREDCLI</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:15</span>
+                                            
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8956</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:16</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Carregando crédito #8956 em Créditos de Clientes...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:19</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Acionando Excluir (Alt + E)...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Cliente de QA: 16356 · RAZAO CREDITO CLIENTE)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Lançamentos Recuperados: 0)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo Inicial de Crédito: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo Inicial de Débito: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8948)</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8956)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Valor Validado: 150.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Histórico Validado: QA CREDITO CLIENTE 16356 INCLUSAO)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Tipo, Movimento e Origem: C / C / D)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Saldo de Crédito: 0.00 → 150.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Preparação · Saldo de Débito: 0.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Crédito Removido: 8948)</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Crédito Removido: 8956)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Exclusão · Saldo de Crédito: 150.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Exclusão · Saldo de Débito: 0.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:39</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:21</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Cenário concluído e validado com sucesso!</span>
                                             
@@ -1706,7 +1866,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
 
                                 <!-- Bottom Close Button -->
                                 <div class="flex justify-end pt-2 border-t border-slate-800/80">
-                                    <button onclick="toggleDetails(2607)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
+                                    <button onclick="toggleDetails(2611)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar Detalhes</span>
                                     </button>
@@ -1724,9 +1884,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                         data-name="conflito de alteração e preservação do crédito e saldo [finanças | crédito de clientes] conflito de alteração e preservação do crédito e saldo"
                         data-metodo="test_deadlock_credito_cliente_tabela_credcli"
                         data-triage=""
-                        data-id="2608">
+                        data-id="2612">
                         
-                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2608">
+                        <td class="inline-block md:table-cell px-0 py-0 md:px-4 md:py-4 whitespace-nowrap text-xs font-mono font-medium text-slate-400 text-left md:text-center mb-1 md:mb-0" title="ID Banco: #2612">
                             #04
                         </td>
                         
@@ -1773,16 +1933,16 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs font-mono font-medium text-slate-600 align-middle">
-                            17.03s
+                            17.09s
                         </td>
                         
                         <td class="inline-block md:table-cell px-0 py-1.5 mr-2 md:mr-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-center text-xs text-slate-500 font-medium align-middle">
-                            28/11/2026 22:05:57
+                            28/11/2026 22:11:40
                         </td>
 
                         <td class="block md:table-cell px-0 pt-2 pb-0 md:px-4 md:py-4 whitespace-nowrap text-left md:text-right text-xs col-acao">
                             
-                            <button id="btn-toggle-2608" onclick="toggleDetails(2608)" 
+                            <button id="btn-toggle-2612" onclick="toggleDetails(2612)" 
                                 data-orig-html="Evidências"
                                 data-orig-class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors"
                                 class="font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-1.5 rounded-lg transition-colors">
@@ -1794,7 +1954,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
 
                     <!-- Expandable Details Row for Breadcrumbs Timeline & Errors -->
                     
-                    <tr id="details-2608" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
+                    <tr id="details-2612" class="hidden bg-slate-900 text-slate-100 border-y border-slate-800 details-row">
                         <td colspan="7" class="block md:table-cell p-0 border-y border-slate-800 md:max-w-0 w-full">
                             <div class="p-6 space-y-5 bg-slate-900 text-slate-100 w-full overflow-hidden">
                                 
@@ -1804,9 +1964,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md shrink-0">
                                             Evidências do cenário
                                         </span>
-                                        <span class="text-xs text-slate-400 font-medium truncate">#2608 — Conflito de alteração e preservação do crédito e saldo</span>
+                                        <span class="text-xs text-slate-400 font-medium truncate">#2612 — Conflito de alteração e preservação do crédito e saldo</span>
                                     </div>
-                                    <button onclick="toggleDetails(2608)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
+                                    <button onclick="toggleDetails(2612)" class="shrink-0 px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm" title="Fechar painel de detalhes">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar</span>
                                     </button>
@@ -1830,7 +1990,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                     
                                     
                                     
-                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8950</span></li>
+                                    <li class="break-words"><span class="font-semibold text-slate-200">Código do Crédito:</span> <span class="text-emerald-300">8958</span></li>
                                     
                                     
                                     
@@ -1884,263 +2044,270 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
                                 </ul>
                                 <details>
                                     <summary class="cursor-pointer text-sm font-semibold text-slate-300 mb-3">
-                                        Passos técnicos (36)
+                                        Passos técnicos (37)
                                     </summary>
                                     <div class="flex items-center gap-2 mb-3">
                                         <span class="px-2.5 py-0.5 text-xs font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded-md">
-                                            Linha do Tempo E2E (36 passos)
+                                            Linha do Tempo E2E (37 passos)
                                         </span>
                                         <span class="text-xs text-slate-400 font-mono">[Finanças | Crédito de Clientes] Conflito de alteração e preservação do crédito e saldo</span>
                                     </div>
                                     <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2 max-h-72 overflow-y-auto w-full">
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:40</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:23</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Iniciando cenário: test_deadlock_credito_cliente_tabela_credcli</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:40</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:23</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Abrindo tela Crédito de Clientes (Finanças)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:41</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:24</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Manutenção na tela de filtro...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:43</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:25</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Tela Créditos de Clientes aberta com sucesso.</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:43</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:26</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Incluir (Alt + I)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:44</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:26</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:27</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Configurando Tipo e Tipo do Lançamento para 'Crédito'...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:45</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:28</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Cliente: 16356...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:45</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:28</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:7] = '16356'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:46</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:29</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Histórico: QA DEADLOCK CREDITO CLIENTE 16356...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:46</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:29</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA DEADLOCK CREDITO CLIENTE 16356'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:47</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:30</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preenchendo Valor: 150,00...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:47</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:30</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:4] = '150,00'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:48</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:31</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Gravando registro (SGO Alt+O) -> CREDCLI</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:48</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:31</span>
                                             
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8950</span>
-                                            
-                                        </div>
-                                        
-                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:48</span>
-                                            
-                                            <span class="text-slate-300 break-words min-w-0">🔹 Carregando crédito #8950 em Créditos de Clientes...</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ ID extraído do SGO log: 8958</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:51</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:31</span>
+                                            
+                                            <span class="text-slate-300 break-words min-w-0">🔹 Carregando crédito #8958 em Créditos de Clientes...</span>
+                                            
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:34</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando modo de alteração (Alt + A)...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:52</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:35</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Preencheu Win32 [CLASS:TDBEdit; INSTANCE:5] = 'QA DEADLOCK CREDITO CLIENTE 16356 ALTERACAO'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:52</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:35</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Acionando Salvar (Alt + O) para provocar Deadlock...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:53</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:36</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Aguardando diálogo de Deadlock aparecer...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:53</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:36</span>
                                             
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Diálogo de Deadlock capturado com sucesso! (HWND=3015234)</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Diálogo de Deadlock capturado com sucesso! (HWND=19401800)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:53</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:36</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'OK'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:54</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:36</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:54</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:37</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Cancelando edição e restaurando formulário...</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:56</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:39</span>
                                             
                                             <span class="text-slate-300 break-words min-w-0">🔹 Clicou botão Win32 'Fechar'</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Cliente de QA: 16356)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Lançamentos Recuperados: 0)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
-                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8950)</span>
+                                            <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Código do Crédito: 8958)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Histórico Original: QA DEADLOCK CREDITO CLIENTE 16356)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Histórico Tentado na Tela: QA DEADLOCK CREDITO CLIENTE 16356 ALTERACAO)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Mensagem de Concorrência: Deadlock. Update conflicts with concurrent update.)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Histórico Após Rollback: QA DEADLOCK CREDITO CLIENTE 16356)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo de Crédito Antes e Após o Bloqueio: 150.00 → 150.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo de Débito Antes e Após o Bloqueio: 0.00 → 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo de Crédito Após Limpeza: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Registro auditado (Saldo de Débito Após Limpeza: 0.00)</span>
                                             
                                         </div>
                                         
                                         <div class="flex items-start gap-3 text-xs font-mono py-1 border-b border-slate-900/80 last:border-0 w-full break-words">
-                                            <span class="text-slate-500 shrink-0 select-none">22:05:57</span>
+                                            <span class="text-slate-500 shrink-0 select-none">22:11:40</span>
                                             
                                             <span class="text-emerald-400 font-semibold break-words min-w-0">✅ Cenário concluído e validado com sucesso!</span>
                                             
@@ -2154,7 +2321,7 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
 
                                 <!-- Bottom Close Button -->
                                 <div class="flex justify-end pt-2 border-t border-slate-800/80">
-                                    <button onclick="toggleDetails(2608)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
+                                    <button onclick="toggleDetails(2612)" class="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 border border-slate-700 transition-colors shadow-sm">
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
                                         <span>Fechar Detalhes</span>
                                     </button>
@@ -2260,8 +2427,8 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
     Chart.defaults.font.family = "'Plus Jakarta Sans', sans-serif";
     Chart.defaults.color = '#64748b';
 
-    const passedCount = 3;
-    const failedCount = 1;
+    const passedCount = 4;
+    const failedCount = 0;
     const skippedCount = 0;
 
     // 1. Donut Results Chart
@@ -2301,9 +2468,9 @@ E   RuntimeError: Não foi possível ativar o modo de inclusão em 'Créditos de
     });
 
     // 2. Trend History Chart (from SQLite)
-    const trendLabels = ["28/11 14:13", "28/11 14:17", "28/11 14:20", "28/11 14:30", "28/11 15:01", "28/11 15:22", "28/11 15:45", "28/11 17:34", "28/11 17:38", "28/11 22:04"];
-    const trendPassed = [1, 1, 2, 34, 4, 3, 157, 1, 3, 3];
-    const trendFailed = [1, 1, 0, 0, 0, 0, 1, 0, 0, 1];
+    const trendLabels = ["28/11 14:17", "28/11 14:20", "28/11 14:30", "28/11 15:01", "28/11 15:22", "28/11 15:45", "28/11 17:34", "28/11 17:38", "28/11 22:04", "28/11 22:10"];
+    const trendPassed = [1, 2, 34, 4, 3, 157, 1, 3, 3, 4];
+    const trendFailed = [1, 0, 0, 0, 0, 1, 0, 0, 1, 0];
     const trendSkipped = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
 
     const ctxTrend = document.getElementById('trendChart').getContext('2d');
